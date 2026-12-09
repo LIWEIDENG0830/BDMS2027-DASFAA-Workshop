@@ -40,9 +40,9 @@ This workshop welcomes different kinds of papers that emphasize theoretical foun
 ## Important Dates
 
 
-* Paper submission due: 01/03/2027
-* Notification of Acceptance: 20/03/2027
-* Camera-Ready Papers Due: 25/03/2027
+* Paper submission due: January 30, 2027 (tentative)
+* Notification of Acceptance: March 1, 2027 (tentative)
+* Camera-Ready Papers Due: March 15, 2027 (tentative)
 * Workshop date: 27/04/2027
 
 
@@ -56,7 +56,7 @@ Authors are invited to submit electronically original, English-language research
 
 ## Submission
 
-Please submit your paper to lide@aau.dk with the title 'BDMS2027 Submission'.
+All submissions must be made electronically in PDF format through the CMT system. The workshop submission link will be announced here once it is available.
 
 
 
