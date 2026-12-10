@@ -34,7 +34,7 @@ This workshop welcomes different kinds of papers that emphasize theoretical foun
 
 * Dr. Liwei Deng, Aalborg University, Denmark
 * Prof. Yan Zhao, University of Electronic Science and Technology of China, China
-* Prof. Xiaoling Wang, East China Normal University, China 
+* Prof. Xiaoling Wang, Northeastern University, China 
 * Prof. Kai Zheng, University of Electronic Science and Technology of China, China 
 
 ## Important Dates
