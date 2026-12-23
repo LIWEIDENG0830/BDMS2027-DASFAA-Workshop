@@ -58,10 +58,6 @@ Authors are invited to submit electronically original, English-language research
 
 All submissions must be made electronically in PDF format through the CMT system. The workshop submission link will be announced here once it is available.
 
+## Acknowledgment
 
-
-
-
-
-
-
+The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
