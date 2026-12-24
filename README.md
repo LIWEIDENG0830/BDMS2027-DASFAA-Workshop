@@ -37,26 +37,32 @@ This workshop welcomes different kinds of papers that emphasize theoretical foun
 * Prof. Xiaoling Wang, Northeastern University, China 
 * Prof. Kai Zheng, University of Electronic Science and Technology of China, China 
 
-## Important Dates
+## Important Dates (AoE)
 
 
-* Paper submission due: January 30, 2027 (tentative)
-* Notification of Acceptance: March 1, 2027 (tentative)
-* Camera-Ready Papers Due: March 15, 2027 (tentative)
-* Workshop date: 27/04/2027
+* Paper submission due: February 10, 2027
+* Notification of Acceptance: March 1, 2027
+* Camera-Ready Papers Due: March 15, 2027
+* Workshop date: To be announced
 
 
 ## Publication
 
 DASFAA (Database Systems for Advanced Applications) is an annual international database conference, typically located in the Asia Pacific region, aimed at showcasing the state-of-the-art and the broad range of activities in database-related research and development. It provides a forum for technical presentations and discussions among database researchers, developers and users from academia, business and industry.
 
-DASFAA 2027 will be held from April 27-30, 2027 in Shenyang, China.
+DASFAA 2027 will be held from May 27-30, 2027 in Shenyang, China.
 
 Authors are invited to submit electronically original, English-language research contributions not concurrently submitted elsewhere. Accepted papers will be published by Springer as proceedings in Lecture Notes in Computer Science (LNCS). All submitted papers should be Springer LNCS camera-ready format. The style files are available from Springer LNCS site. All submissions files should be in PDF formats. The length of the paper could be 10 to 15 pages. The number of pages should not exceed 15 pages. Any paper more than 15 pages will be rejected.
 
 ## Submission
 
-All submissions must be made electronically in PDF format through the CMT system. The workshop submission link will be announced here once it is available.
+<!-- All submissions must be made electronically in PDF format through the CMT system. The workshop submission link will be announced here once it is available. -->
+
+All submissions must be made electronically in PDF format through the Microsoft CMT system.
+
+**Submission Site:** [BDMS 2027 CMT Submission System](https://cmt3.research.microsoft.com/BDMS2027)
+
+**Submission Deadline:** February 10, 2027 (23:59 AoE).
 
 ## Acknowledgment
 
